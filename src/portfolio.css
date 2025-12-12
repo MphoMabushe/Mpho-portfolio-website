@@ -1,0 +1,14 @@
+.logo {
+    max-width: 90px;
+}
+nav ul{
+    padding: 0;
+    margin: 0;
+}
+nav li{
+    display: inline;
+    list-style: none;
+    line-height: 80px;
+    font-size: 28px;
+    margin-left: 15px;
+}
