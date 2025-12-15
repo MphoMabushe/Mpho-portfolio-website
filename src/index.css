@@ -11,3 +11,12 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+.name{
+  padding-right: 300px;
+  font-size: 60px;
+  font-family: 'Times New Roman', Times, serif;
+}
+.secondname{
+  font-size: 60px;
+  font-family: 'Times New Roman', Times, serif;
+}
