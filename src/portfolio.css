@@ -1,23 +1,68 @@
+body{
+    margin: 0px;
+}
+.name,.surname,{
+    padding-top: 10px;
+}
+.intro,.fun-fact{
+    padding-top: 100px;
+    padding-bottom:0px;
+}
 .logo {
     max-width: 90px;
+}
+.portfolio-picture{
+    width: 300px;
+    height: 300px;
+}
+nav{
+    background:#E6B29C;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 100%;
+    padding-top: 0;
+}
+nav a{
+    color: #610A3D;
 }
 nav ul{
     padding: 0;
     margin: 0;
+    
 }
 nav li{
     display: inline;
     list-style: none;
     line-height: 80px;
     font-size: 28px;
-    margin-left: 15px;
+    margin: 15px;
+    padding: 15px;
+    color: #610A3D;
 }
 .container-fluid{
-    background-color: white;
+    background: #9C7472;
+    color: white;
+}
+.social-links{
+    position: fixed;
 }
 .social-links li{
     list-style: none;
     font-size: 45px;
     width:0px ;
-    
 }
+.projects{
+    overflow-x: auto;
+    overscroll-behavior-inline:contain;
+}
+.img{
+    margin:20px;
+    padding: 20px;
+}
+@media (max-width:960px) {
+
+   
+    }
+       
+    
