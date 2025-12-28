@@ -13,61 +13,58 @@ library.add(fas, far, fab)
 export default function Portfolio(props) {       
      return(
      <div className="container-fluid">
-  <nav>
-      <div className="d-flex justify-content-between">
+  <nav >
+      <div className="d-flex justify-content-between md">
 
-    <img src="/mlogo.png" alt="Mpho logo" title="Homepage" className="logo ">
+    <img src="/mlogo.png" alt="Mpho logo" title="Homepage" className="logo">
     </img>
     <ul>
 
       <li className="active"> <a href="index.html" title="Homepage">Home</a></li>
-      <li> <a href="#about-mpho" title="About Mpho">Projects</a></li>
-      <li> <a href="#mpho-projects" title="Mpho's work">Resume</a></li>
+      <li> <a href="./projects.js" title="Projects">Projects</a></li>
+      <li> <a href="./resume.js" title="Resume">Resume</a></li>
     </ul>
     </div>
   </nav>
-  < div className="row">
- < div className="col-6">
- <h3 className="intro">Hi I am</h3>
+ <h3 className="intro">Hi, I am</h3>
     <h1 className="name">MPHO</h1>
      <h2 className="secondname ">MABUSHE</h2>
-    </div>
-     < div className="col-6 fun-fact ">
-      <h3 className="fun-fact">FUN FACT</h3><h3>I learn complex stuff
-         better <br></br>when incorporating <br></br>them with music</h3>
-  </div>
-  </div>
-  <div className="row p-5 d-flex">
-    <div className="col-3">
+  <div className="row d-flex">
+    <div className="col-lg-3 d-none d-md-block">
   <ul class="social-links">
   <li><a href="mailto:wendyxmabushe@gmail.com" class="email-link" rel="noreferrer"><FontAwesomeIcon icon="fa-solid fa-message" /></a></li>
   <li><a href="www.linkedin.com/in/mphomabushe" target="_blank" title="linkedin profile" rel="noreferrer"><FontAwesomeIcon icon="fa-brands fa-linkedin" /></a></li>
   <li><a href="https://github.com/MphoMabushe" target="_blank" title="github profile" rel="noreferrer"><FontAwesomeIcon icon="fa-brands fa-github" /></a></li>
   </ul>
 </div>
-<div className="col-3">
+<div className="col-lg-3 col-md-2 about-section">
+  <h2 class="mt-4">
+          Front-end developer,based in South Africa
+      </h2>
   <p>I'm a dedicated beginner software developer. 
-    <br/>
     I thrive on the challenge of bringing website ideas to life,
-    <br/>
      enjoying the process of transforming code into functional, 
-     <br/>
-     usable experiences</p>
+     usable experiences.I learn complex stuff better when incorporating them with music
+</p>
+<button className="btn btn-light"> <a href="./">DOWNLOAD CV</a></button>
     </div>
-    <div className="col-3">
-<img  src="/mphom.jpg" alt="mpho" title="Bio picture" className="portfolio-picture img-fluid rounded-circle shadow p-3 mb-5 bg-pink rounded "></img>
+    <div className="col-lg-3 col-md-2">
 </div>
-<h1 className="p-2">My Projects</h1>
-<div className="row d-flex justify-content-center projects">
-  <img  src="/signupwebsite.png" alt="mpho" title="signupwebsite" className="col-3 d-flex projects-elements" ></img>
- <img  src="/reactapp.png" alt="mpho" title="reactapp"className="col-3 d-flex  projects-elements" ></img>
-<img  src="/responsivewebsite.png" alt="mpho" title="responsivewebsite"className="col-3  projects-elements" ></img>
- </div>
- </div>
- <div>
-  <button> MY RESUME</button>
+<img  src="/portfolioo.jpg" alt="mpho" title="Bio picture" className="portfolio-picture img-fluid p-3 mb-5"></img>
+ <div className="contact-section d-inline-block d-md-none">
+   <h1>
+    Lets get intouch!
+</h1>
+ <ul class="social-linkssmall">
+  <li><a href="mailto:wendyxmabushe@gmail.com" class="email-link" rel="noreferrer"><FontAwesomeIcon icon="fa-solid fa-message" /></a></li>
+  <li><a href="www.linkedin.com/in/mphomabushe" target="_blank" title="linkedin profile" rel="noreferrer"><FontAwesomeIcon icon="fa-brands fa-linkedin" /></a></li>
+  <li><a href="https://github.com/MphoMabushe" target="_blank" title="github profile" rel="noreferrer"><FontAwesomeIcon icon="fa-brands fa-github" /></a></li>
+  </ul>
   </div>
-  <p>This project was coded by <a href="https://www.instagram.com/mphomabushe/">Mpho Mabushe</a>,is <a href="https://github.com/MphoMabushe">open-sourced on Github</a> and<a href="https://app.netlify.com/teams/mphomabushe/projects"> hosted on Netlify</a></p>
-   </div>
-);
+</div>
+ <footer>
+  This project was coded by <a href="https://www.instagram.com/mphomabushe/">Mpho Mabushe</a>,is <a href="https://github.com/MphoMabushe">open-sourced on Github</a> and<a href="https://app.netlify.com/teams/mphomabushe/projects"> hosted on Netlify</a>
+  </footer>
+  </div>
+     );
 }

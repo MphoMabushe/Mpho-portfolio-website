@@ -1,7 +1,16 @@
 body{
     margin: 0px;
 }
-.name,.surname,{
+.about-section{
+    padding-left: 0;
+font-size: medium;
+}
+.portfolio-picture{
+    max-width: 550px;
+    padding:0;
+    margin:0;
+}
+.name,.surname{
     padding-top: 10px;
 }
 .intro,.fun-fact{
@@ -16,12 +25,12 @@ body{
     height: 300px;
 }
 nav{
-    background:#E6B29C;
     position: fixed;
     top: 0;
     width: 100%;
     z-index: 100%;
     padding-top: 0;
+    background-color: #9C7472;
 }
 nav a{
     color: #610A3D;
@@ -40,17 +49,36 @@ nav li{
     padding: 15px;
     color: #610A3D;
 }
+nav a:hover,nav li.active a{
+    color:azure;
+    transition: all 100ms ease-in-out;
+}
 .container-fluid{
     background: #9C7472;
     color: white;
 }
 .social-links{
     position: fixed;
+    padding: 0;
+    margin:0;
+
+}
+.social-linkssmall{
+    display: inline-flex;
+    list-style: none;
+    text-align: center;
+    margin:0;
+    padding:0;
+}
+.social-linkssmall a{
+margin:20px;
+font-size: medium;
 }
 .social-links li{
     list-style: none;
     font-size: 45px;
     width:0px ;
+    background-color: #610A3D;
 }
 .projects{
     overflow-x: auto;
@@ -60,9 +88,45 @@ nav li{
     margin:20px;
     padding: 20px;
 }
+.name{
+  padding-right: 300px;
+  font-size: 60px;
+  font-family: 'Times New Roman', Times, serif;
+}
+.secondname{
+  font-size: 60px;
+  font-family: 'Times New Roman', Times, serif;
+}
+footer{
+  padding-top:0;
+  margin:0;
+}
+
 @media (max-width:960px) {
 
-   
+.logo{
+    max-width: 50px;
+}
+    .social-links{
+    padding-left:0 ;
+    margin: 0;
+}
+.name,.secondname{
+    font-size: 40px;
+    padding-left: 30px;
+}
+nav li{
+    line-height: 50px;
+    font-size: 22px;
+    margin: 0;
+    padding-left:0;
     }
-       
+       .about-section{
+        text-align: center;
+       }
+       .contact-section{
+        background-color:#E6B29C;
+        padding:30px
+       }
+}
     
