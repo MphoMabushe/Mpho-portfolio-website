@@ -46,7 +46,7 @@ export default function Portfolio(props) {
      enjoying the process of transforming code into functional, 
      usable experiences.I learn complex stuff better when incorporating them with music
 </p>
-<button className="btn btn-light"> <a href="./">DOWNLOAD CV</a></button>
+<button className="button"> <a href="./">DOWNLOAD CV</a></button>
     </div>
     <div className="col-lg-3 col-md-2">
 </div>

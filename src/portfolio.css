@@ -8,7 +8,7 @@ font-size: medium;
 .portfolio-picture{
     max-width: 550px;
     padding:0;
-    margin:0;
+    margin:auto;
 }
 .name,.surname{
     padding-top: 10px;
@@ -16,6 +16,18 @@ font-size: medium;
 .intro,.fun-fact{
     padding-top: 100px;
     padding-bottom:0px;
+}
+.button{
+    background-color: #E6B29C;
+    padding: 10px;
+    border: none;
+    border-radius:8px ;
+    cursor: pointer;
+    font-size: 15px;
+}
+.button:hover{
+    background-color: white;
+     transition: all 100ms ease-in-out;
 }
 .logo {
     max-width: 90px;
