@@ -22,7 +22,7 @@ export default function Projects() {
         
               <li className="active"> <a href="/" title="Homepage">Home</a></li>
               <li> <Link to="/projects" title="Projects">Projects</Link></li>
-              <li> <a href="/resume" title="Resume">Resume</a></li>
+              <li> <a href="/resume.pdf" title="Resume">Resume</a></li>
             </ul>
             </div>
           </nav>
