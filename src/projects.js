@@ -16,40 +16,40 @@ export default function Projects() {
     <div className="container-fluid">
           <nav >
               <div className="d-flex justify-content-between md">
-        
             <img src="/mlogo.png" alt="Mpho logo" title="Homepage" className="logo">
             </img>
             <ul>
         
               <li className="active"> <a href="/" title="Homepage">Home</a></li>
               <li> <Link to="/projects" title="Projects">Projects</Link></li>
-              <li> <Link to="/resume" title="Resume">Resume</Link></li>
+              <li> <a href="/resume" title="Resume">Resume</a></li>
             </ul>
             </div>
           </nav>
+          <p className="heading">Projects I've Worked On </p>
 <div className="row mb-5">
             <div className="col d-none d-lg-block">
                 <img src="./reactapp.png" id="mpho-projects" alt="weather-project-preview" className="img-fluid rounded weather-image"></img>
                 </div>
                 <div className="col">
-                    <div className="project-description mt-5">
-                    <h2 className="mb-5">
-                        weather project
+                    <div className="project-description">
+                    <h2 >
+                        Weather Project
                     </h2>
-                    <p className="mb-5 text-muted description" >
-                In this weather app project, users can enter any city name to get the 5-day weather forecast or simply click on the “Use Current Location” button to get their current location’s weather details, including temperature, wind speed, humidity, and more.  
+                    <p className=" text-muted description" >
+                This weather app project was built using react, users can enter any city name to get the 5-day weather forecast or simply click on the “Use Current Location” button to get their current location’s weather details, including temperature, wind speed, humidity, and more.  
                     </p>
                     <a href="https://reatrapp.netlify.app/" target="_blank" rel="noreferrer" title="weather project link" className=" button btn btn-branding-outline">Learn more</a>
                     </div>
                 </div>
                 <div className="row mt-5">
                     <div className="col">
-                    <div className="project-description">
+                    <div className="description">
                         <h2 className="mb-5">
                             Guitar Lesson Website
                         </h2>
                         <p className="mb-5 text-muted description" >
-                            The acoustic guitar is one of the most popular instruments for a reason. With it, countless artists have learned to express themselves through music. If this is your first time trying the guitar or the first instrument you've ever played, take heart
+                           The guitar signupwebsite was built using basic HTML and CSS The acoustic guitar is one of the most popular instruments for a reason. With it, countless artists have learned to express themselves through music. If this is your first time trying the guitar or the first instrument you've ever played and would like to learn take heart and sign up for lessons.
                         </p>
                         <a href="https://s3.amazonaws.com/shecodesio-production/challenge_submissions/files/002/115/019/original/learn_guitar.html?1709466622" target="_blank" rel="noreferrer" title="guitar website link" className=" button btn btn-branding-outline">Learn more</a>
                      </div>
@@ -68,7 +68,11 @@ export default function Projects() {
                         Responsive Portfolio
                     </h2>
                     <p className="mb-5 text-muted description" >
-                In this weather app project, users can enter any city name to get the 5-day weather forecast or simply click on the “Use Current Location” button to get their current location’s weather details, including temperature, wind speed, humidity, and more.  
+This portfolio website is built using semantic HTML and modern CSS to deliver a clean, structured, and responsive user experience.
+It features intuitive navigation and interactive elements designed to guide users seamlessly through the content.
+Careful attention has been given to layout, typography, and visual hierarchy to ensure clarity and readability across devices.
+The design prioritizes accessibility and performance while maintaining a polished, professional appearance.
+Overall, the portfolio demonstrates strong front-end fundamentals and a user-centred approach to web design  
                     </p>
                     <a href="https://mpho-portfolio-d9f5d1.netlify.app/" target="_blank" rel="noreferrer" title="weather project link" className=" button btn btn-branding-outline">Learn more</a>
                     </div>

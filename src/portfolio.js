@@ -22,7 +22,7 @@ export default function Portfolio(props) {
 
       <li className="active"> <a href="/" title="Homepage">Home</a></li>
       <li> <Link to="/projects" title="Projects">Projects</Link></li>
-      <li> <Link to="/resume" title="Resume">Resume</Link></li>
+      <li><a href="/resume.pdf" target="_blank" rel="noreferrer">Resume</a></li>
     </ul>
     </div>
   </nav>
@@ -41,12 +41,12 @@ export default function Portfolio(props) {
   <h2 class="mt-4">
           Front-end developer,based in South Africa
       </h2>
-  <p>I'm a dedicated beginner software developer. 
+  <p>I'm a beginner software developer. 
     I thrive on the challenge of bringing website ideas to life,
      enjoying the process of transforming code into functional, 
-     usable experiences.I learn complex stuff better when incorporating them with music
+     usable experiences.
 </p>
-<button className="button"> <a href="./">DOWNLOAD CV</a></button>
+<button className="button"> <a href="/resume.pdf" target="_blank" rel="noreferrer">DOWNLOAD CV</a></button>
     </div>
     <div className="col-lg-3 col-md-2">
 <img  src="/portfolioo.jpg" alt="mpho" title="Bio picture" className="portfolio-picture img-fluid p-3 mb-5"></img></div>
