@@ -71,7 +71,7 @@ export default function Projects() {
                     <p className="mb-5 text-muted description" >
                 In this weather app project, users can enter any city name to get the 5-day weather forecast or simply click on the “Use Current Location” button to get their current location’s weather details, including temperature, wind speed, humidity, and more.  
                     </p>
-                    <a href="https://mpho-portfolio-d9f5d1.netlify.app/" target="_blank" title="weather project link" className=" button btn btn-branding-outline">Learn more</a>
+                    <a href="https://mpho-portfolio-d9f5d1.netlify.app/" target="_blank" rel="no refferer" title="weather project link" className=" button btn btn-branding-outline">Learn more</a>
                     </div>
                 </div>
                       </div>
