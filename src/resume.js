@@ -2,6 +2,7 @@ import { pdfjs } from 'react-pdf';
 
 
 
+
 export default function Resume(){
     return(
     <div>

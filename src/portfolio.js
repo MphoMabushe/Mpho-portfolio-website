@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import 'bootstrap/dist/css/bootstrap.css';
 import './portfolio.css';
 import { library } from '@fortawesome/fontawesome-svg-core' 
@@ -20,9 +21,9 @@ export default function Portfolio(props) {
     </img>
     <ul>
 
-      <li className="active"> <a href="index.html" title="Homepage">Home</a></li>
-      <li> <a href="./projects.js" title="Projects">Projects</a></li>
-      <li> <a href="./resume.js" title="Resume">Resume</a></li>
+      <li className="active"> <a href="/" title="Homepage">Home</a></li>
+      <li> <Link to="/projects" title="Projects">Projects</Link></li>
+      <li> <Link to="/resume" title="Resume">Resume</Link></li>
     </ul>
     </div>
   </nav>
@@ -30,7 +31,7 @@ export default function Portfolio(props) {
     <h1 className="name">MPHO</h1>
      <h2 className="secondname ">MABUSHE</h2>
   <div className="row d-flex">
-    <div className="col-lg-3 d-none d-md-block">
+    <div className="col-lg-3 col-md-2 d-none d-md-block">
   <ul class="social-links">
   <li><a href="mailto:wendyxmabushe@gmail.com" class="email-link" rel="noreferrer"><FontAwesomeIcon icon="fa-solid fa-message" /></a></li>
   <li><a href="www.linkedin.com/in/mphomabushe" target="_blank" title="linkedin profile" rel="noreferrer"><FontAwesomeIcon icon="fa-brands fa-linkedin" /></a></li>
@@ -49,9 +50,8 @@ export default function Portfolio(props) {
 <button className="button"> <a href="./">DOWNLOAD CV</a></button>
     </div>
     <div className="col-lg-3 col-md-2">
-</div>
-<img  src="/portfolioo.jpg" alt="mpho" title="Bio picture" className="portfolio-picture img-fluid p-3 mb-5"></img>
- <div className="contact-section d-inline-block d-md-none">
+<img  src="/portfolioo.jpg" alt="mpho" title="Bio picture" className="portfolio-picture img-fluid p-3 mb-5"></img></div>
+ <div className="contact-section d-inline-block d-md-none mt-5">
    <h1>
     Lets get intouch!
 </h1>

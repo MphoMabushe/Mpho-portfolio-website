@@ -1,0 +1,88 @@
+body{
+    margin: auto;
+}
+nav{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 100%;
+    padding-top: 0;
+    background-color: #9C7472;
+}
+nav a{
+    color: #610A3D;
+}
+nav ul{
+    padding: 0;
+    margin: 0;
+    
+}
+nav li{
+    display: inline;
+    list-style: none;
+    line-height: 80px;
+    font-size: 28px;
+    margin: 15px;
+    padding: 15px;
+    color: #610A3D;
+}
+nav a{
+text-decoration: none;
+}
+nav a:hover,nav li.active a{
+    color:azure;
+    transition: all 100ms ease-in-out;
+}
+.project-description{
+    margin-top: 200px;
+        padding:0 ;
+        text-align: center;
+    }
+    .responsive-description {
+        margin-top: 30px;
+    }
+    
+    .button a{
+    text-decoration: none;
+  font-family:'Segoe UI', 'Roboto', 'Oxygen';
+color: white;
+}
+.button:hover{
+    background-color:#610A3D;
+     transition: all 100ms ease-in-out;
+}
+.weather-image{
+    margin-top: 100px;
+}
+.social-linkssmall{
+    display: inline-flex;
+    list-style: none;
+    text-align: center;
+    margin:0;
+    padding:0;
+}
+.social-linkssmall a{
+margin:20px;
+font-size: medium;
+}
+ .contact-section{
+        background-color:#E6B29C;
+        width: 90%;
+        margin: auto;
+        padding: 18px;
+       }
+footer{
+  padding-top:0;
+  margin:30px;
+}
+@media (max-width:960px) {
+.project-description{
+    margin-top: auto;
+}
+nav li{
+    line-height: 50px;
+    font-size: 22px;
+    margin: 0;
+    padding-left:0;
+    }
+}
