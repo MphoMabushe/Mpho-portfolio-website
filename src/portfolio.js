@@ -1,4 +1,3 @@
-import React from "react";
 import { Link } from "react-router-dom";
 import 'bootstrap/dist/css/bootstrap.css';
 import './portfolio.css';
@@ -34,7 +33,7 @@ export default function Portfolio(props) {
     <div className="col-lg-3 col-md-2 d-none d-md-block">
   <ul class="social-links">
   <li><a href="mailto:wendyxmabushe@gmail.com" class="email-link" rel="noreferrer"><FontAwesomeIcon icon="fa-solid fa-message" /></a></li>
-  <li><a href="www.linkedin.com/in/mphomabushe" target="_blank" title="linkedin profile" rel="noreferrer"><FontAwesomeIcon icon="fa-brands fa-linkedin" /></a></li>
+  <li><a href="www.linkedin.com/in/mphomabushe" target="_blank"  title="linkedin profile" rel="noreferrer"><FontAwesomeIcon icon="fa-brands fa-linkedin" /></a></li>
   <li><a href="https://github.com/MphoMabushe" target="_blank" title="github profile" rel="noreferrer"><FontAwesomeIcon icon="fa-brands fa-github" /></a></li>
   </ul>
 </div>

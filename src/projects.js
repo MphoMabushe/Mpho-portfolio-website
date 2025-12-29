@@ -1,4 +1,3 @@
-import react from "react";
 import './projects.css';
 import { Link } from "react-router-dom";
 import 'bootstrap/dist/css/bootstrap.css';
@@ -40,7 +39,7 @@ export default function Projects() {
                     <p className="mb-5 text-muted description" >
                 In this weather app project, users can enter any city name to get the 5-day weather forecast or simply click on the “Use Current Location” button to get their current location’s weather details, including temperature, wind speed, humidity, and more.  
                     </p>
-                    <a href="https://reatrapp.netlify.app/" target="_blank" rel="norefferer" title="weather project link" className=" button btn btn-branding-outline">Learn more</a>
+                    <a href="https://reatrapp.netlify.app/" target="_blank" rel="noreferrer" title="weather project link" className=" button btn btn-branding-outline">Learn more</a>
                     </div>
                 </div>
                 <div className="row mt-5">
@@ -52,7 +51,7 @@ export default function Projects() {
                         <p className="mb-5 text-muted description" >
                             The acoustic guitar is one of the most popular instruments for a reason. With it, countless artists have learned to express themselves through music. If this is your first time trying the guitar or the first instrument you've ever played, take heart
                         </p>
-                        <a href="https://s3.amazonaws.com/shecodesio-production/challenge_submissions/files/002/115/019/original/learn_guitar.html?1709466622" target="_blank" rel="norefferer" title="guitar website link" className=" button btn btn-branding-outline">Learn more</a>
+                        <a href="https://s3.amazonaws.com/shecodesio-production/challenge_submissions/files/002/115/019/original/learn_guitar.html?1709466622" target="_blank" rel="noreferrer" title="guitar website link" className=" button btn btn-branding-outline">Learn more</a>
                      </div>
                         </div>
                     <div className="col d-none d-lg-block">
@@ -71,7 +70,7 @@ export default function Projects() {
                     <p className="mb-5 text-muted description" >
                 In this weather app project, users can enter any city name to get the 5-day weather forecast or simply click on the “Use Current Location” button to get their current location’s weather details, including temperature, wind speed, humidity, and more.  
                     </p>
-                    <a href="https://mpho-portfolio-d9f5d1.netlify.app/" target="_blank" rel="no refferer" title="weather project link" className=" button btn btn-branding-outline">Learn more</a>
+                    <a href="https://mpho-portfolio-d9f5d1.netlify.app/" target="_blank" rel="noreferrer" title="weather project link" className=" button btn btn-branding-outline">Learn more</a>
                     </div>
                 </div>
                       </div>
